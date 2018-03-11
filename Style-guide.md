@@ -29,7 +29,9 @@ code which results in code that is harder to read than not following any standar
 ## Conventions
 In order to communicate correctly to your fellow programmers, it is important to have a consistent
 convention to describe your source code in words.
-- **Parenthesis**:
+- **Parenthesis**: The round brackets `(` `)` will be referred as _parenthesis_. The `(`
+character is referred to as _opening parenthesis_ or _left parenthesis_ and the `)` character is
+referred to as _closing parenthesis_ or _right parenthesis_. 
 - **Braces**:
 - **Angle brackets**:
 - **Tilde**:
