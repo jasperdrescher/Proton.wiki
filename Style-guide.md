@@ -1,5 +1,6 @@
 ## Table of contents
 - [Introduction](#introduction)
+- [Conventions](#conventions)
 
 ## Introduction
 The primary purpose of this style guide is to encourage programmers to develop readable, usable,
@@ -23,4 +24,17 @@ its way into a release.
 For the sake of consistency, if you are maintaining source code that adheres to an obvious coding
 standard then stick to that standard within that source file. Do not mix coding standards in the same
 source file. Mixing coding standards in the same document will only result in messy, inconsistent source
-code which results in code that is harder to read than not following any standard in the first place. 
+code which results in code that is harder to read than not following any standard in the first place.
+
+## Conventions
+In order to communicate correctly to your fellow programmers, it is important to have a consistent
+convention to describe your source code in words.
+- **Parenthesis**:
+- **Braces**:
+- **Angle brackets**:
+- **Tilde**:
+- **Double quotation marks**:
+- **Quotation marks**:
+- **Backslash**: Escape character
+- **Forward slash**:
+- **Shift operator**: left shift >> and right shift <<
