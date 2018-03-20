@@ -40,3 +40,7 @@ referred to as _closing parenthesis_ or _right parenthesis_.
 - **Backslash**: Escape character
 - **Forward slash**:
 - **Shift operator**: left shift >> and right shift <<
+
+## Comments
+
+## Marcos
