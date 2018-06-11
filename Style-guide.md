@@ -1,5 +1,6 @@
 ## Table of contents
 - [Introduction](#introduction)
+- [Environment](#environment)
 - [Conventions](#conventions)
 
 ## Introduction
@@ -25,6 +26,11 @@ For the sake of consistency, if you are maintaining source code that adheres to 
 standard then stick to that standard within that source file. Do not mix coding standards in the same
 source file. Mixing coding standards in the same document will only result in messy, inconsistent source
 code which results in code that is harder to read than not following any standard in the first place.
+
+## Environment
+- Tabs should be 4 spaces.
+- Line-endings should be Unix.
+- Includes and paths should use forward slashes.
 
 ## Conventions
 In order to communicate correctly to your fellow programmers, it is important to have a consistent
